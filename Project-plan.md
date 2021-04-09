@@ -14,3 +14,7 @@ This project will repeat the original study. In the original study there is no r
 ## Gene annotation
 The original study use RNA-seq data to annotate the gene. In order to repeat this step, using BRAKER is a good choice. The reference time for this program is blank, considering other annotation programs take around 2h, this step should have 4h, just in case.
 
+# Time Schedule
+04.09 Check the raw data, update the plan(if needed)
+04.10~04.11 Reads qualaty check and start genome assembly
+04.12 Start assembly evaluation(uncertain about the time needed)
