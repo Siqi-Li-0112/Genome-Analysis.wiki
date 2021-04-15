@@ -20,8 +20,11 @@ The original study use RNA-seq data to annotate the gene. In order to repeat thi
 ## Differential Expression Analysis
 In this step, STAR will be first used to map the RNA-seq data against the genome. Then HTseq will be used to count reads that map on the gens, and DESeq2 will be used to perform the differential expression analysis after we get the count table.
 
-# Time Schedule
-* 04.09 Check the raw data, update the plan(if needed)
-* 04.10~04.11 Reads qualaty check and start genome assembly
-* 04.12 Start assembly evaluation(uncertain about the time needed)
+# Time Schedule and Work Flow
+1. 4.15~4.17 Genome assembly with CANU, and Preprocessing Illumina reads at the same time.
+2. 4.20 Correct assembly
+3. 4.20~4.23 Assembly quality assessment
+4. 4.23~4.28 Genome annotation
+5. 4.29~5.4 RNA mapping and reads counting
+6. 5.5~5.11 Differential expression analysis
 
