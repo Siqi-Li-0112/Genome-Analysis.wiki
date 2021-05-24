@@ -1,3 +1,3 @@
 # Genome Assembly
 ## Draft assembly
-The first step is performing a draft assembly. The sequencing data I used in this project is SRR6037732_scaffold_10.fq.gz, which is a PacBio sequencing data for Durio zibethinus: Musang King, scaffold10. I used Canu to assemble the reads. Canu took in 233852 reads and after preprocessing and assembling, output 625 contigs. For detail report from canu please check the 
+The first step is performing a draft assembly. The sequencing data I used in this project is SRR6037732_scaffold_10.fq.gz, which is a PacBio sequencing data for Durio zibethinus: Musang King, scaffold10. I used Canu to assemble the reads. Canu took in 233852 reads and after preprocessing and assembling, output 625 contigs. For detail report from canu please check the [link](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/pacbio.report)
