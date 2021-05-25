@@ -1,5 +1,5 @@
 # Research Goal
-This research is aimed to assemble and annotate the genome of durian. Durian is an economically valuable fruit in Southeast Asia, studying its genome will help researchers have a better understanding of this species, including its evaluation and synthetic pathways of its sepcial smell.
+This research is aimed to assemble and annotate the genome of durian. Durian is an economically valuable fruit in Southeast Asia, studying its genome will help researchers have a better understanding of this species, including its evaluation and synthetic pathways of its special smell.
 
 # Methods and Software
 ## Reads Preprocessing
