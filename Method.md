@@ -17,4 +17,6 @@ For this part I used HTSeq to count reads of each genes base on RNA-seq data and
 
 # Result
 ## Genome assembly result
-The assembly result was evaluated by Quast and MUMmerplot. Quast showed a N50 value of 574089, which is not very high but good enough([Nx Plot](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/Nx_plot.pdf)).
+The assembly result was evaluated by Quast and MUMmerplot. Quast showed a N50 value of 574089, which is not very high but good enough([Nx Plot](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/Nx_plot.pdf)). Quast also showed that the GC content among the scaffold are mostly lower than 50% ([GC content plot](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/GC_content_plot.pdf)), which indicated that the gen density might be low on this scaffold.
+The MUMmerplot result looks pretty bad. ![MUMmerplot](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/MUMmerout.png)
+ 
