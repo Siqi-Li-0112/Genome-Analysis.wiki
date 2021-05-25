@@ -25,5 +25,9 @@ I first compaired the expression of genes in arils from different clades. Used t
 
 For all the significant result please check [here](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/sig-result%20among%202%20clades.csv)
 
-Similar analysis was performed on leaf, root, stem VS aril. Then I collect all the significant results from each comparison and got 74 [genes](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/sig-result%20among%20all%20parts.csv). These genes all express significantly different in aril than other parts, which means they may related to some aril-specific procedures. For significant genes with annotation from eggNOG please check [here](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/sig-result%20among%20all%20parts%20(with%20function).csv)
+Similar analysis was performed on leaf, root, stem VS aril. 
+Following is the first galnce of leaf VS aril and the filtered result (p<0.1 and abs of log2FoldChange >1)
+![First glance](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/deseq_leaf-aril_1.png)![Filtered result](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/deseq_leaf-aril_2.png)
+
+Then I collect all the significant results from each comparison and got 74 [genes](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/sig-result%20among%20all%20parts.csv). These genes all express significantly different in aril than other parts, which means they may related to some aril-specific procedures. For significant genes with annotation from eggNOG please check [here](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/sig-result%20among%20all%20parts%20(with%20function).csv)
  
