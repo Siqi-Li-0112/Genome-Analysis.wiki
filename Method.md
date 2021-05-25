@@ -22,6 +22,7 @@ The MUMmerplot result looks pretty good. Since there were lots of contigs in the
 
 ## Differential expression analysis
 I first compaired the expression of genes in arils from different clades. Used the defult setting to have a first look at the reult. ![](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/deseq_MK-M_1.png) The blue dots are genes that have different expression level among clades. Then I filter the result to select those significantly different genes. I marked those genes that have FDR<0.1 and abs value of log2FoldChange not smaller than 1.0 as significant results, and all others are nonsignificant. This would mark genes whose expression differed by more than two times.![](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/deseq_MK-M_2.png)
+
 For all the significant result please check [here](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/sig-result%20among%202%20clades.csv)
 
 Similar analysis was performed on leaf, root, stem VS aril. Then I collect all the significant results from each comparison and got 74 [genes](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/sig-result%20among%20all%20parts.csv). These genes all express significantly different in aril than other parts, which means they may related to some aril-specific procedures.
