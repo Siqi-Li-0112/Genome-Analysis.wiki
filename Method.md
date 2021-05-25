@@ -18,5 +18,8 @@ For this part I used HTSeq to count reads of each genes base on RNA-seq data and
 # Result
 ## Genome assembly result
 The assembly result was evaluated by Quast and MUMmerplot. Quast showed a N50 value of 574089, which is not very high but good enough([Nx Plot](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/Nx_plot.pdf)). Quast also showed that the GC content among the scaffold are mostly lower than 50% ([GC content plot](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/GC_content_plot.pdf)), which indicated that the gen density might be low on this scaffold.
-The MUMmerplot result looks pretty bad. ![MUMmerplot](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/MUMmerout.png)
+The MUMmerplot result looks pretty bad. ![MUMmerplot](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/MUMmerout.png) I guess this is caused by the short contigs. There is too many short contigs in the genome assembly thus cause overlap on the plot.
+
+## Differential expression analysis
+I first compaired the expression of genes in arils from different clades. Used the defult setting to have a first look at the reult. ![](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/deseq_MK-M_1.png) The blue dots are genes that have different expression level among clades. Then I filter the result to select those significantly different genes. I marked those genes that have FDR<0.1 and abs value of log2FoldChange not smaller than 1.0 as significant results, and all others are nonsignificant. This would mark genes whose expression differed by more than two times.![](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/deseq_MK-M_2.png) 
  
