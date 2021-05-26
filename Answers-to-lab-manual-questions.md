@@ -97,3 +97,13 @@ SAM file is tap-seperated sequences alignment file. It consists of header and al
 # Read counting related
 ## What is the distribution of the counts per gene? Aremost genes expressed? How many counts would indicate that a gene is expressed?
 Take SRR6040092 as an example. Most of genes don't express or in low express level. ![](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/SRR6040092.countDistribution.png)
+
+# Expression analysis related
+## If your expression results differ from those in thepublished article, why could it be?
+There could be many prossable reasons, like low quality assembled genome, different setting when trimming RNA-seq data or difference in genome annotation.
+
+## What effect and implications has the p-value selectionin the expression results?
+In DEseq2 result p-value shows the statistical strength of difference in expression level. Lower p-value means the difference is statistically more reliable.
+
+## What is the q-value and how does it differ from thep-value? Which one should you use to determine if the result is statistica
+Q-value controls the positive false discovery rate in multiple hypothesis test. Beacuse even p-value for each test is low the possebility for false positive in general could still be high, if there are multiple tests. Q-value or FDR is more suitble here.
