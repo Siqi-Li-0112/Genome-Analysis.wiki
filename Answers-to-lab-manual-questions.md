@@ -54,3 +54,46 @@ In my project I only tried Canu, Pilon is used to corrected the assembly but not
 
 ## Can you see any other letter appart from AGTC in your assembly? If so,what are those?
 In my case, excpet for sequence identifier and informations for each contigs, no.
+
+# Assembly evaluation related
+## What do measures like N50,N90,etc.mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, totalsize, longest contig ...)
+N5O value means the when descending sort all the contigs by length, add up the length of contigs until reach 50% of total length, the length of the last contigs is N50 value. N90 is similar but reach 90% of total length. These value can show if there is too many short contigs in the assembly. N50 is the best measurment among them.
+
+## How does your assembly compare with the reference assembly? What can have caused the differences?
+I compared my assembly with the reference by MUMmerplot, it shows that my assembly is generally good but still has some difference with the reference. Especially there is some nonsignificant contigs when compared to the reference which may cause by there are shorts contigs in my assembly that are too short to have a statistically significant result when aligned to reference. The other differences may caused by the assembly steps. In the paper they corrected the PacBio reads again by FALCON after assembling with Canu, this step is missed in my project.
+
+## Why do you think your assembly is better/worse than the public one?
+I think it is worse because it contains too many short contigs.
+
+# Annotation related
+## What types of features are detected by the software? Which ones are more reliable a priori?
+BRAKER detected intron, CDS, exon, start_codon, stop_codon. By priori I think start codon and stop codon are more reliable.
+
+## How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+Maybe I missed some options, BRAKER didn't generate statistical result with its annotation. And in the paper the authors only mentioned the total number of fetures of whole genome but not the specific number of each scaffold. So I don't know.
+
+## Why is it more difficult to do the functional annotationin eukaryotic genomes?
+Because eukaryotic genomes are more complex than prokaryotes. There are many repetitive sequences, exons or other noncoding sequences but "functional" in some ways.
+
+## How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
+In BRAKER and eggNOG, there is no tag as hypothetical protein.
+
+# Mapping related
+## What percentage of your reads map back to your contigs? Why do you think that is?
+
+## What potential issues can cause mRNA reads not to map properly to genes in the chromosome?Do you expect this to differ between prokaryotic and eukaryotic projects?
+
+## What percentage of reads map to genes?
+
+## How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
+
+## What do you interpret from your read coverage differences across the genome?
+
+## Do you see big differences between replicates?
+
+## What is the structure of a SAM file, and how doesit relate to a BAM file?
+SAM file is tap-seperated sequences alignment file. It consists of header and alignment part. Header shows sequence information like sequence and reference identifer, etc. In alignment part each alignment line typically represents the linear alignment of a segment. Each line consists of 11 or more TAB-separated fields, like QNAME, FLAGE, RNAME, etc. BAM file is a compression of SAM file in binary format.
+
+# Read counting related
+## What is the distribution of the counts per gene? Aremost genes expressed? How many counts would indicate that a gene is expressed?
+Take SRR6040092 as an example. Most of genes don't express or in low express level. ![](https://github.com/Siqi-Li-0112/Genome-Analysis/blob/main/result/SRR6040092.countDistribution.png)
